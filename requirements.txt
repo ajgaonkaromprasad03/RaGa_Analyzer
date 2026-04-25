@@ -1,0 +1,10 @@
+gradio
+tensorflow
+keras
+numpy
+pandas
+librosa
+soundfile
+crepe
+h5py
+scikit-learn

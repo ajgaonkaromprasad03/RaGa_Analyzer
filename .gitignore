@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+venv/
+raga_env/
+.env
+.DS_Store
